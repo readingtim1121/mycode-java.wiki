@@ -1,4 +1,4 @@
-#### What is inheritance?
+# What is inheritance?
 This is inheritance.
 
 
