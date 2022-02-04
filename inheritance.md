@@ -1,5 +1,5 @@
 ### What is inheritance?
-### 甚麼是繼承
+### 甚麼是繼承?
 This is inheritance.
 
 
