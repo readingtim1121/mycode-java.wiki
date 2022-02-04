@@ -2,7 +2,7 @@
 ### 甚麼是多形?
 多行有"是一種"的關係
 
-![polymorphism](https://github.com/readingtim1121/mycode-java/blob/main/picture/inheritance.png)
+![polymorphism](https://github.com/readingtim1121/mycode-java/blob/main/picture/fishpolymorphism.png)
 
 書上說:多行就是使用單一介面操作多種形態
 
